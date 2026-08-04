@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 460" role="img" aria-labelledby="title desc">
+  <title id="title">InvoiceDesk Pro project card</title>
+  <desc id="desc">Project card for a PySide6, SQLite, and ReportLab invoicing application with PDF export and backup.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10172c"/>
+      <stop offset="1" stop-color="#172652"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#60a5fa"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="460" rx="28" fill="url(#bg)"/>
+  <rect x="1" y="1" width="958" height="458" rx="27" fill="none" stroke="#818cf8" stroke-opacity=".3" stroke-width="2"/>
+  <g transform="translate(70 70)">
+    <rect width="108" height="132" rx="16" fill="#172554" stroke="#818cf8" stroke-width="2"/>
+    <path d="M25 34h57M25 56h57M25 78h33M25 104h57" fill="none" stroke="#c4b5fd" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="79" cy="79" r="19" fill="#2563eb"/>
+    <path d="m71 79 6 6 11-13" fill="none" stroke="#eff6ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="214" y="116" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="700">InvoiceDesk Pro</text>
+  <text x="216" y="161" fill="#bdc9e8" font-family="Segoe UI, Arial, sans-serif" font-size="22">PySide6 / SQLite / ReportLab</text>
+  <rect x="789" y="75" width="101" height="42" rx="21" fill="#2563eb"/>
+  <text x="839.5" y="102" text-anchor="middle" fill="#eff6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700">v1.0.0</text>
+  <rect x="70" y="236" width="820" height="2" fill="url(#accent)" opacity=".62"/>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#e2e8f0">
+    <g transform="translate(70 278)">
+      <rect width="20" height="20" rx="6" fill="#2563eb"/>
+      <path d="m5 10 3 3 7-7" fill="none" stroke="#eff6ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="33" y="17">Invoicing</text>
+    </g>
+    <g transform="translate(270 278)">
+      <rect width="20" height="20" rx="6" fill="#7c3aed"/>
+      <path d="m5 10 3 3 7-7" fill="none" stroke="#f5f3ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="33" y="17">PDF exports</text>
+    </g>
+    <g transform="translate(505 278)">
+      <rect width="20" height="20" rx="6" fill="#0f766e"/>
+      <path d="m5 10 3 3 7-7" fill="none" stroke="#f0fdfa" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="33" y="17">Backup &amp; restore</text>
+    </g>
+  </g>
+  <rect x="70" y="349" width="196" height="45" rx="22.5" fill="#312e81"/>
+  <text x="168" y="378" text-anchor="middle" fill="#eef2ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600">OFFLINE BUSINESS APP</text>
+  <text x="890" y="384" text-anchor="end" fill="#a5b4fc" font-family="Consolas, monospace" font-size="18">customers • invoices • reports</text>
+</svg>

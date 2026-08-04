@@ -1,0 +1,17 @@
+# Operating-system and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Python validation artifacts
+__pycache__/
+*.py[cod]
+
+# Local-only notes and environment files
+.env
+.env.*
+*.local
+
+# Keep private sales material outside this public repository
+freelance-sales-kit/
